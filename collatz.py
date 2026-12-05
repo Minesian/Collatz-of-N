@@ -1,7 +1,4 @@
 def collatz(n):
-    if n <= 0:
-        print("number:")
-        return
     steps = 0
     sequence = [n]
     while n != 1:
