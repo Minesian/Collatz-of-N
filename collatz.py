@@ -1,3 +1,4 @@
+# Collatz
 def collatz(n):
     steps = 0
     sequence = [n]
@@ -8,7 +9,13 @@ def collatz(n):
             n = 3 * n + 1
         sequence.append(n)
         steps += 1
+    print(f"Starting number: {sequence[0]}")
     print("Sequence:", sequence)
     print("Steps:", steps)
-n = int(input("Number: " ))
-collatz(n)
+    
+# Start and end
+n = int(input("Start at: "))
+lim = int(input("Stop at: "))
+while n <= lim:
+    collatz(n)
+    n += 1
